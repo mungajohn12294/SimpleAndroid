@@ -1,0 +1,27 @@
+# Built files
+*.apk
+*.ap_
+*.aab
+*.jar
+*.keystore
+
+# Build directories
+build/
+app/build/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Local configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
